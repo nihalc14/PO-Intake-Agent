@@ -1,0 +1,71 @@
+{
+  "doc_id": "PO-1002",
+  "filename": "po_1002_description_only.pdf",
+  "render_kind": "text_layer_portrait_description_only",
+  "po_number": "PO-1002",
+  "account_id": "acct_002",
+  "buyer_name_printed": "Coastal Plumbing Supply Inc.",
+  "header": {
+    "ship_to_printed": "1190 Harbor Blvd, Long Beach, CA 90802",
+    "requested_delivery_date": "2026-09-22",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "stated_total": 2605.48
+  },
+  "expected_account_id": "acct_002",
+  "expected_header_status": "ready_to_commit",
+  "computed_lines_total": 2605.48,
+  "notes": "No SKU codes printed; descriptions fully specify attributes so each maps to exactly one SKU. Last line is below MOQ.",
+  "lines": [
+    {
+      "raw_text": "1/2\", Stainless Steel, Cap, NPT, Class 300, Schedule 80",
+      "requested_sku_text": null,
+      "requested_qty": 60,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-SS-050-NPT-CL300-033",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 60.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "3 in, PVC, 45\u00b0 Elbow, Socket, Schedule 40",
+      "requested_sku_text": null,
+      "requested_qty": 30,
+      "expected_status": "matched",
+      "expected_matched_sku": "EL45-PVC-300-SOK-NA-116",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 30.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "80mm, Stainless Steel, Flange, Flanged, Class 600, Schedule 80",
+      "requested_sku_text": null,
+      "requested_qty": 6,
+      "expected_status": "matched",
+      "expected_matched_sku": "FLG-SS-300-FLD-CL600-166",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 6.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "1-1/2\", Carbon Steel, Reducer, Flanged, Class 150, Schedule 40",
+      "requested_sku_text": null,
+      "requested_qty": 30,
+      "expected_status": "matched",
+      "expected_matched_sku": "RED-CS-150-FLD-CL150-241",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 30.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "1-1/2\", Brass, Coupling, NPT, Class 150",
+      "requested_sku_text": null,
+      "requested_qty": 10,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-BRS-150-NPT-CL150-044",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 20.0,
+      "expected_moq_adjusted": true
+    }
+  ]
+}

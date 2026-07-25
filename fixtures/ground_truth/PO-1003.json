@@ -1,0 +1,42 @@
+{
+  "doc_id": "PO-1003",
+  "filename": "po_1003_ambiguous.pdf",
+  "render_kind": "text_layer_portrait_ambiguous",
+  "po_number": "PO-1003",
+  "account_id": "acct_003",
+  "buyer_name_printed": "Summit Industrial Piping Co.",
+  "header": {
+    "ship_to_printed": "77 Quarry Rd, Denver, CO 80216",
+    "requested_delivery_date": "2026-09-22",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "stated_total": 666.84
+  },
+  "expected_account_id": "acct_003",
+  "expected_header_status": "needs_review",
+  "computed_lines_total": 0.0,
+  "notes": "Each line omits exactly one attribute that distinguishes two real catalog SKUs -> must escalate.",
+  "lines": [
+    {
+      "raw_text": "1/2\", Stainless Steel, Ball Valve, NPT, Class 300",
+      "requested_sku_text": null,
+      "requested_qty": 2,
+      "expected_status": "escalated",
+      "expected_escalation_reason": "schedule"
+    },
+    {
+      "raw_text": "3/4\", Carbon Steel, Ball Valve, NPT, Class 150",
+      "requested_sku_text": null,
+      "requested_qty": 2,
+      "expected_status": "escalated",
+      "expected_escalation_reason": "schedule"
+    },
+    {
+      "raw_text": "3\", Stainless Steel, Ball Valve, Class 300, Schedule 40",
+      "requested_sku_text": null,
+      "requested_qty": 2,
+      "expected_status": "escalated",
+      "expected_escalation_reason": "thread_type"
+    }
+  ]
+}

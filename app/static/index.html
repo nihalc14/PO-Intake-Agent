@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>PO Intake Agent — Reviewer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <h1>PO Intake Agent</h1>
+      <section class="upload-box">
+        <label for="file-input" class="file-label">Choose PO PDF</label>
+        <input id="file-input" type="file" accept="application/pdf" />
+        <button id="upload-btn" disabled>Upload &amp; Process</button>
+        <p id="upload-status" class="hint"></p>
+      </section>
+      <section class="orders-list">
+        <h2>Orders</h2>
+        <ul id="orders-ul"></ul>
+      </section>
+    </aside>
+
+    <main class="detail" id="detail">
+      <p class="empty-state">Upload a PO PDF or select an order from the list to review it.</p>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

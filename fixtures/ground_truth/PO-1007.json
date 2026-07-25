@@ -1,0 +1,61 @@
+{
+  "doc_id": "PO-1007",
+  "filename": "po_1007_scanned.pdf",
+  "render_kind": "image_only_scanned_portrait",
+  "po_number": "PO-1007",
+  "account_id": "acct_007",
+  "buyer_name_printed": "Ironclad Refrigeration & Piping",
+  "header": {
+    "ship_to_printed": "88 Foundry Ln, Cleveland, OH 44113",
+    "requested_delivery_date": "2026-09-22",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "stated_total": 2030.16
+  },
+  "expected_account_id": "acct_007",
+  "expected_header_status": "ready_to_commit",
+  "computed_lines_total": 2030.16,
+  "notes": "Fully rasterized page (no text layer) simulating a scanned document.",
+  "lines": [
+    {
+      "raw_text": "CAP-SS-050-FLD-CL300-032 - 1/2\", Stainless Steel, Cap, Flanged, Class 300, Schedule 80",
+      "requested_sku_text": "CAP-SS-050-FLD-CL300-032",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-SS-050-FLD-CL300-032",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "EL45-CS-300-FLD-CL600-115 - 3\", Carbon Steel, 45\u00b0 Elbow, Flanged, Class 600, Schedule 40",
+      "requested_sku_text": "EL45-CS-300-FLD-CL600-115",
+      "requested_qty": 20,
+      "expected_status": "matched",
+      "expected_matched_sku": "EL45-CS-300-FLD-CL600-115",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 20.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "FLG-BRS-300-NPT-CL150-165 - 3\", Brass, Flange, NPT, Class 150",
+      "requested_sku_text": "FLG-BRS-300-NPT-CL150-165",
+      "requested_qty": 4,
+      "expected_status": "matched",
+      "expected_matched_sku": "FLG-BRS-300-NPT-CL150-165",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 4.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "PLG-SS-400-FLD-CL300-240 - 4\", Stainless Steel, Plug, Flanged, Class 300, Schedule 80",
+      "requested_sku_text": "PLG-SS-400-FLD-CL300-240",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "PLG-SS-400-FLD-CL300-240",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    }
+  ]
+}

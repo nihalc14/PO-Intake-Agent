@@ -1,0 +1,61 @@
+{
+  "doc_id": "PO-1005",
+  "filename": "po_1005_rotated.pdf",
+  "render_kind": "text_layer_rotated_5deg",
+  "po_number": "PO-1005",
+  "account_id": "acct_005",
+  "buyer_name_printed": "Delta Water Works Ltd.",
+  "header": {
+    "ship_to_printed": "22 Levee St, Baton Rouge, LA 70802",
+    "requested_delivery_date": "2026-09-22",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "stated_total": 1572.16
+  },
+  "expected_account_id": "acct_005",
+  "expected_header_status": "ready_to_commit",
+  "computed_lines_total": 1572.16,
+  "notes": "Entire page content rotated 5 degrees via canvas transform; verbatim SKUs, mm size variants.",
+  "lines": [
+    {
+      "raw_text": "CAP-CS-050-FLD-CL300-028 - 15mm, Carbon Steel, Cap, Flanged, Class 300, Schedule 40",
+      "requested_sku_text": "CAP-CS-050-FLD-CL300-028",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-CS-050-FLD-CL300-028",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "EL45-CS-200-NPT-CL300-111 - 50mm, Carbon Steel, 45\u00b0 Elbow, NPT, Class 300, Schedule 40",
+      "requested_sku_text": "EL45-CS-200-NPT-CL300-111",
+      "requested_qty": 20,
+      "expected_status": "matched",
+      "expected_matched_sku": "EL45-CS-200-NPT-CL300-111",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 20.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "FLG-SS-200-FLD-CL300-161 - 50mm, Stainless Steel, Flange, Flanged, Class 300, Schedule 10",
+      "requested_sku_text": "FLG-SS-200-FLD-CL300-161",
+      "requested_qty": 4,
+      "expected_status": "matched",
+      "expected_matched_sku": "FLG-SS-200-FLD-CL300-161",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 4.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "PLG-CS-400-NPT-CL300-236 - 100mm, Carbon Steel, Plug, NPT, Class 300, Schedule 40",
+      "requested_sku_text": "PLG-CS-400-NPT-CL300-236",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "PLG-CS-400-NPT-CL300-236",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    }
+  ]
+}

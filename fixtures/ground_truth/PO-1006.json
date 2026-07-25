@@ -1,0 +1,61 @@
+{
+  "doc_id": "PO-1006",
+  "filename": "po_1006_landscape.pdf",
+  "render_kind": "text_layer_landscape",
+  "po_number": "PO-1006",
+  "account_id": "acct_006",
+  "buyer_name_printed": "Union Square Facilities Group",
+  "header": {
+    "ship_to_printed": "500 Market St, San Francisco, CA 94105",
+    "requested_delivery_date": "2026-09-22",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "stated_total": 1479.24
+  },
+  "expected_account_id": "acct_006",
+  "expected_header_status": "ready_to_commit",
+  "computed_lines_total": 1479.24,
+  "notes": "Landscape page orientation, verbatim SKUs.",
+  "lines": [
+    {
+      "raw_text": "CAP-PVC-050-SOK-CL125-030 - 1/2\", PVC, Cap, Socket, Class 125, Schedule 40",
+      "requested_sku_text": "CAP-PVC-050-SOK-CL125-030",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-PVC-050-SOK-CL125-030",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "EL45-BRS-075-CMP-CL125-113 - 3/4\", Brass, 45\u00b0 Elbow, Compression, Class 125",
+      "requested_sku_text": "EL45-BRS-075-CMP-CL125-113",
+      "requested_qty": 20,
+      "expected_status": "matched",
+      "expected_matched_sku": "EL45-BRS-075-CMP-CL125-113",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 20.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "FLG-CS-075-FLD-CL300-163 - 3/4\", Carbon Steel, Flange, Flanged, Class 300, Schedule 80",
+      "requested_sku_text": "FLG-CS-075-FLD-CL300-163",
+      "requested_qty": 4,
+      "expected_status": "matched",
+      "expected_matched_sku": "FLG-CS-075-FLD-CL300-163",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 4.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "PLG-SS-400-FLD-CL150-238 - 4\", Stainless Steel, Plug, Flanged, Class 150, Schedule 10",
+      "requested_sku_text": "PLG-SS-400-FLD-CL150-238",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "PLG-SS-400-FLD-CL150-238",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    }
+  ]
+}

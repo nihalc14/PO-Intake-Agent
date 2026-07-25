@@ -1,0 +1,71 @@
+{
+  "doc_id": "PO-1001",
+  "filename": "po_1001_baseline.pdf",
+  "render_kind": "text_layer_portrait_verbatim_sku",
+  "po_number": "PO-1001",
+  "account_id": "acct_001",
+  "buyer_name_printed": "Riverside Mechanical Contractors LLC",
+  "header": {
+    "ship_to_printed": "4820 Industrial Pkwy, Riverside, CA 92501",
+    "requested_delivery_date": "2026-09-22",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "stated_total": 1886.56
+  },
+  "expected_account_id": "acct_001",
+  "expected_header_status": "ready_to_commit",
+  "computed_lines_total": 1886.56,
+  "notes": "Baseline clean PO: verbatim SKUs, portrait, text-layer.",
+  "lines": [
+    {
+      "raw_text": "CAP-CS-150-NPT-CL150-023 - 1-1/2\", Carbon Steel, Cap, NPT, Class 150, Schedule 40",
+      "requested_sku_text": "CAP-CS-150-NPT-CL150-023",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-CS-150-NPT-CL150-023",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "EL45-PVC-050-NPT-NA-106 - 1/2\", PVC, 45\u00b0 Elbow, NPT, Schedule 80",
+      "requested_sku_text": "EL45-PVC-050-NPT-NA-106",
+      "requested_qty": 20,
+      "expected_status": "matched",
+      "expected_matched_sku": "EL45-PVC-050-NPT-NA-106",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 20.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "FLG-SS-050-FLD-CL300-156 - 1/2\", Stainless Steel, Flange, Flanged, Class 300, Schedule 10",
+      "requested_sku_text": "FLG-SS-050-FLD-CL300-156",
+      "requested_qty": 4,
+      "expected_status": "matched",
+      "expected_matched_sku": "FLG-SS-050-FLD-CL300-156",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 4.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "PLG-SS-200-FLD-CL300-231 - 2\", Stainless Steel, Plug, Flanged, Class 300, Schedule 40",
+      "requested_sku_text": "PLG-SS-200-FLD-CL300-231",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "PLG-SS-200-FLD-CL300-231",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "UNI-CS-150-NPT-CL150-281 - 1-1/2\", Carbon Steel, Union, NPT, Class 150, Schedule 80",
+      "requested_sku_text": "UNI-CS-150-NPT-CL150-281",
+      "requested_qty": 20,
+      "expected_status": "matched",
+      "expected_matched_sku": "UNI-CS-150-NPT-CL150-281",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 20.0,
+      "expected_moq_adjusted": false
+    }
+  ]
+}

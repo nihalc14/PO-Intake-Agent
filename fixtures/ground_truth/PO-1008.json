@@ -1,0 +1,61 @@
+{
+  "doc_id": "PO-1008",
+  "filename": "po_1008_header_defects.pdf",
+  "render_kind": "text_layer_portrait_header_defects",
+  "po_number": "PO-1008",
+  "account_id": "acct_008",
+  "buyer_name_printed": "PSM Inc",
+  "header": {
+    "ship_to_printed": "615 Grain Elevator Rd, Omaha, NE 68102",
+    "requested_delivery_date": "2026-07-29",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "stated_total": 1732.12
+  },
+  "expected_account_id": "acct_008",
+  "expected_header_status": "needs_review",
+  "computed_lines_total": 1649.64,
+  "notes": "Buyer name printed as an account alias (tests alias resolution). Stated total inflated 5% above computed total (tests total-variance check). Requested delivery date is 5 days out; GVL-BRS-150-NPT-CL125-169 has a 15-day lead time and is infeasible (tests lead-time feasibility check). Re-submitting this same PO number/account a second time is the duplicate_po test case.",
+  "lines": [
+    {
+      "raw_text": "CAP-PVC-100-NPT-NA-035 - 1\", PVC, Cap, NPT, Schedule 80",
+      "requested_sku_text": "CAP-PVC-100-NPT-NA-035",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-PVC-100-NPT-NA-035",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "EL45-CS-400-FLD-CL300-118 - 4\", Carbon Steel, 45\u00b0 Elbow, Flanged, Class 300, Schedule 40",
+      "requested_sku_text": "EL45-CS-400-FLD-CL300-118",
+      "requested_qty": 20,
+      "expected_status": "matched",
+      "expected_matched_sku": "EL45-CS-400-FLD-CL300-118",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 20.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "FLG-SS-400-FLD-CL300-168 - 4\", Stainless Steel, Flange, Flanged, Class 300, Schedule 80",
+      "requested_sku_text": "FLG-SS-400-FLD-CL300-168",
+      "requested_qty": 4,
+      "expected_status": "matched",
+      "expected_matched_sku": "FLG-SS-400-FLD-CL300-168",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 4.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "GVL-BRS-150-NPT-CL125-169 - 1-1/2\", Brass, Gate Valve, NPT, Class 125",
+      "requested_sku_text": "GVL-BRS-150-NPT-CL125-169",
+      "requested_qty": 2,
+      "expected_status": "matched",
+      "expected_matched_sku": "GVL-BRS-150-NPT-CL125-169",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 2.0,
+      "expected_moq_adjusted": false
+    }
+  ]
+}

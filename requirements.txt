@@ -1,0 +1,12 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+sqlalchemy==2.0.36
+pydantic==2.13.4
+python-multipart==0.0.20
+pymupdf==1.25.1
+reportlab==4.2.5
+pillow==11.0.0
+rapidfuzz==3.11.0
+google-genai==2.14.0
+python-dotenv==1.0.1
+pytest==8.3.4

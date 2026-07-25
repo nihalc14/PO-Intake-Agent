@@ -1,0 +1,144 @@
+{
+  "matching": {
+    "total_labelled_lines": 74,
+    "primary_threshold": 0.7,
+    "primary_gate_passed": true,
+    "sweep": [
+      {
+        "threshold": 0.5,
+        "total_lines": 74,
+        "correct": 71,
+        "false_confident_matches": 3,
+        "false_confident_match_rate": 0.0405,
+        "false_confident_match_examples": [
+          {
+            "doc_id": "PO-1003",
+            "raw_text": "1/2\", Stainless Steel, Ball Valve, NPT, Class 300",
+            "predicted_sku": "BVL-SS-050-NPT-CL300-007",
+            "confidence": 0.65
+          },
+          {
+            "doc_id": "PO-1003",
+            "raw_text": "3/4\", Carbon Steel, Ball Valve, NPT, Class 150",
+            "predicted_sku": "BVL-CS-075-NPT-CL150-015",
+            "confidence": 0.65
+          },
+          {
+            "doc_id": "PO-1003",
+            "raw_text": "3\", Stainless Steel, Ball Valve, Class 300, Schedule 40",
+            "predicted_sku": "BVL-SS-300-NPT-CL300-019",
+            "confidence": 0.65
+          }
+        ],
+        "over_escalations": 0,
+        "over_escalation_rate": 0.0,
+        "over_escalation_examples": []
+      },
+      {
+        "threshold": 0.6,
+        "total_lines": 74,
+        "correct": 71,
+        "false_confident_matches": 3,
+        "false_confident_match_rate": 0.0405,
+        "false_confident_match_examples": [
+          {
+            "doc_id": "PO-1003",
+            "raw_text": "1/2\", Stainless Steel, Ball Valve, NPT, Class 300",
+            "predicted_sku": "BVL-SS-050-NPT-CL300-007",
+            "confidence": 0.65
+          },
+          {
+            "doc_id": "PO-1003",
+            "raw_text": "3/4\", Carbon Steel, Ball Valve, NPT, Class 150",
+            "predicted_sku": "BVL-CS-075-NPT-CL150-015",
+            "confidence": 0.65
+          },
+          {
+            "doc_id": "PO-1003",
+            "raw_text": "3\", Stainless Steel, Ball Valve, Class 300, Schedule 40",
+            "predicted_sku": "BVL-SS-300-NPT-CL300-019",
+            "confidence": 0.65
+          }
+        ],
+        "over_escalations": 0,
+        "over_escalation_rate": 0.0,
+        "over_escalation_examples": []
+      },
+      {
+        "threshold": 0.7,
+        "total_lines": 74,
+        "correct": 74,
+        "false_confident_matches": 0,
+        "false_confident_match_rate": 0.0,
+        "false_confident_match_examples": [],
+        "over_escalations": 0,
+        "over_escalation_rate": 0.0,
+        "over_escalation_examples": []
+      },
+      {
+        "threshold": 0.8,
+        "total_lines": 74,
+        "correct": 74,
+        "false_confident_matches": 0,
+        "false_confident_match_rate": 0.0,
+        "false_confident_match_examples": [],
+        "over_escalations": 0,
+        "over_escalation_rate": 0.0,
+        "over_escalation_examples": []
+      }
+    ]
+  },
+  "header": {
+    "checks": [
+      {
+        "check": "alias_resolution",
+        "passed": true,
+        "buyer_name_printed": "PSM Inc",
+        "resolved_account_id": "acct_008",
+        "confidence": 1.0
+      },
+      {
+        "check": "total_mismatch",
+        "passed": true,
+        "computed_lines_total": 1649.64,
+        "stated_total": 1732.12,
+        "variance_pct": 0.0476
+      },
+      {
+        "check": "infeasible_date",
+        "passed": true,
+        "requested_delivery_date": "2026-07-29",
+        "lines": [
+          {
+            "sku": "CAP-PVC-100-NPT-NA-035",
+            "feasible": true,
+            "earliest_feasible_date": "2026-07-26"
+          },
+          {
+            "sku": "EL45-CS-400-FLD-CL300-118",
+            "feasible": true,
+            "earliest_feasible_date": "2026-07-29"
+          },
+          {
+            "sku": "FLG-SS-400-FLD-CL300-168",
+            "feasible": false,
+            "earliest_feasible_date": "2026-08-02"
+          },
+          {
+            "sku": "GVL-BRS-150-NPT-CL125-169",
+            "feasible": false,
+            "earliest_feasible_date": "2026-08-08"
+          }
+        ]
+      },
+      {
+        "check": "duplicate_po",
+        "passed": true,
+        "po_number": "PO-1001",
+        "account_id": "acct_001"
+      }
+    ],
+    "seeded_defect_recall": 1.0,
+    "recall_100_pct": true
+  }
+}

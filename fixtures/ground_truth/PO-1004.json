@@ -1,0 +1,471 @@
+{
+  "doc_id": "PO-1004",
+  "filename": "po_1004_page_break.pdf",
+  "render_kind": "text_layer_portrait_page_break",
+  "po_number": "PO-1004",
+  "account_id": "acct_004",
+  "buyer_name_printed": "Northgate Fire Protection Systems",
+  "header": {
+    "ship_to_printed": "300 Northgate Dr, Portland, OR 97217",
+    "requested_delivery_date": "2026-09-22",
+    "payment_terms": "Net 30",
+    "currency": "USD",
+    "stated_total": 27668.6
+  },
+  "expected_account_id": "acct_004",
+  "expected_header_status": "ready_to_commit",
+  "computed_lines_total": 27668.6,
+  "notes": "28 line items; the rendered table spans multiple pages.",
+  "lines": [
+    {
+      "raw_text": "CAP-SS-125-NPT-CL300-025 - 1-1/4\", Stainless Steel, Cap, NPT, Class 300, Schedule 80",
+      "requested_sku_text": "CAP-SS-125-NPT-CL300-025",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-SS-125-NPT-CL300-025",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CAP-SS-125-NPT-CL600-026 - 1-1/4\", Stainless Steel, Cap, NPT, Class 600, Schedule 10",
+      "requested_sku_text": "CAP-SS-125-NPT-CL600-026",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-SS-125-NPT-CL600-026",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CAP-SS-125-NPT-CL300-027 - 1-1/4\", Stainless Steel, Cap, NPT, Class 300, Schedule 40",
+      "requested_sku_text": "CAP-SS-125-NPT-CL300-027",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-SS-125-NPT-CL300-027",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CAP-CS-050-FLD-CL300-028 - 1/2\", Carbon Steel, Cap, Flanged, Class 300, Schedule 40",
+      "requested_sku_text": "CAP-CS-050-FLD-CL300-028",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-CS-050-FLD-CL300-028",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CAP-PVC-050-SOK-NA-029 - 1/2\", PVC, Cap, Socket, Schedule 80",
+      "requested_sku_text": "CAP-PVC-050-SOK-NA-029",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-PVC-050-SOK-NA-029",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CAP-PVC-050-SOK-CL125-030 - 1/2\", PVC, Cap, Socket, Class 125, Schedule 40",
+      "requested_sku_text": "CAP-PVC-050-SOK-CL125-030",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-PVC-050-SOK-CL125-030",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CAP-SS-050-NPT-CL300-031 - 1/2\", Stainless Steel, Cap, NPT, Class 300, Schedule 40",
+      "requested_sku_text": "CAP-SS-050-NPT-CL300-031",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-SS-050-NPT-CL300-031",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CAP-SS-050-FLD-CL300-032 - 1/2\", Stainless Steel, Cap, Flanged, Class 300, Schedule 80",
+      "requested_sku_text": "CAP-SS-050-FLD-CL300-032",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-SS-050-FLD-CL300-032",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CAP-SS-050-NPT-CL300-033 - 1/2\", Stainless Steel, Cap, NPT, Class 300, Schedule 80",
+      "requested_sku_text": "CAP-SS-050-NPT-CL300-033",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-SS-050-NPT-CL300-033",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CAP-CU-100-CMP-NA-034 - 1\", Copper, Cap, Compression",
+      "requested_sku_text": "CAP-CU-100-CMP-NA-034",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-CU-100-CMP-NA-034",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CAP-PVC-100-NPT-NA-035 - 1\", PVC, Cap, NPT, Schedule 80",
+      "requested_sku_text": "CAP-PVC-100-NPT-NA-035",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-PVC-100-NPT-NA-035",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CAP-SS-100-NPT-CL150-036 - 1\", Stainless Steel, Cap, NPT, Class 150, Schedule 40",
+      "requested_sku_text": "CAP-SS-100-NPT-CL150-036",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-SS-100-NPT-CL150-036",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CAP-PVC-200-NPT-NA-037 - 2\", PVC, Cap, NPT, Schedule 80",
+      "requested_sku_text": "CAP-PVC-200-NPT-NA-037",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-PVC-200-NPT-NA-037",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CAP-SS-200-NPT-CL150-038 - 2\", Stainless Steel, Cap, NPT, Class 150, Schedule 10",
+      "requested_sku_text": "CAP-SS-200-NPT-CL150-038",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-SS-200-NPT-CL150-038",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CAP-PVC-075-NPT-CL125-039 - 3/4\", PVC, Cap, NPT, Class 125, Schedule 80",
+      "requested_sku_text": "CAP-PVC-075-NPT-CL125-039",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-PVC-075-NPT-CL125-039",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CAP-SS-075-FLD-CL300-040 - 3/4\", Stainless Steel, Cap, Flanged, Class 300, Schedule 80",
+      "requested_sku_text": "CAP-SS-075-FLD-CL300-040",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-SS-075-FLD-CL300-040",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CAP-CS-300-FLD-CL150-041 - 3\", Carbon Steel, Cap, Flanged, Class 150, Schedule 80",
+      "requested_sku_text": "CAP-CS-300-FLD-CL150-041",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-CS-300-FLD-CL150-041",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CAP-SS-300-FLD-CL600-042 - 3\", Stainless Steel, Cap, Flanged, Class 600, Schedule 80",
+      "requested_sku_text": "CAP-SS-300-FLD-CL600-042",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-SS-300-FLD-CL600-042",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CAP-CS-400-FLD-CL300-043 - 4\", Carbon Steel, Cap, Flanged, Class 300, Schedule 80",
+      "requested_sku_text": "CAP-CS-400-FLD-CL300-043",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CAP-CS-400-FLD-CL300-043",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-BRS-150-NPT-CL150-044 - 1-1/2\", Brass, Coupling, NPT, Class 150",
+      "requested_sku_text": "CPL-BRS-150-NPT-CL150-044",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-BRS-150-NPT-CL150-044",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-CS-150-NPT-CL150-045 - 1-1/2\", Carbon Steel, Coupling, NPT, Class 150, Schedule 80",
+      "requested_sku_text": "CPL-CS-150-NPT-CL150-045",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-CS-150-NPT-CL150-045",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-SS-150-FLD-CL300-046 - 1-1/2\", Stainless Steel, Coupling, Flanged, Class 300, Schedule 10",
+      "requested_sku_text": "CPL-SS-150-FLD-CL300-046",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-SS-150-FLD-CL300-046",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-PVC-125-SOK-CL125-047 - 1-1/4\", PVC, Coupling, Socket, Class 125, Schedule 80",
+      "requested_sku_text": "CPL-PVC-125-SOK-CL125-047",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-PVC-125-SOK-CL125-047",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-CS-050-FLD-CL300-048 - 1/2\", Carbon Steel, Coupling, Flanged, Class 300, Schedule 80",
+      "requested_sku_text": "CPL-CS-050-FLD-CL300-048",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-CS-050-FLD-CL300-048",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-PVC-050-NPT-NA-049 - 1/2\", PVC, Coupling, NPT, Schedule 80",
+      "requested_sku_text": "CPL-PVC-050-NPT-NA-049",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-PVC-050-NPT-NA-049",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-SS-050-FLD-CL300-050 - 1/2\", Stainless Steel, Coupling, Flanged, Class 300, Schedule 80",
+      "requested_sku_text": "CPL-SS-050-FLD-CL300-050",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-SS-050-FLD-CL300-050",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-SS-050-FLD-CL150-051 - 1/2\", Stainless Steel, Coupling, Flanged, Class 150, Schedule 40",
+      "requested_sku_text": "CPL-SS-050-FLD-CL150-051",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-SS-050-FLD-CL150-051",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-BRS-100-CMP-CL150-052 - 1\", Brass, Coupling, Compression, Class 150",
+      "requested_sku_text": "CPL-BRS-100-CMP-CL150-052",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-BRS-100-CMP-CL150-052",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-CS-100-NPT-CL600-053 - 1\", Carbon Steel, Coupling, NPT, Class 600, Schedule 40",
+      "requested_sku_text": "CPL-CS-100-NPT-CL600-053",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-CS-100-NPT-CL600-053",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-SS-100-NPT-CL600-054 - 1\", Stainless Steel, Coupling, NPT, Class 600, Schedule 10",
+      "requested_sku_text": "CPL-SS-100-NPT-CL600-054",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-SS-100-NPT-CL600-054",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-SS-100-FLD-CL300-055 - 1\", Stainless Steel, Coupling, Flanged, Class 300, Schedule 80",
+      "requested_sku_text": "CPL-SS-100-FLD-CL300-055",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-SS-100-FLD-CL300-055",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-CS-200-NPT-CL600-056 - 2\", Carbon Steel, Coupling, NPT, Class 600, Schedule 80",
+      "requested_sku_text": "CPL-CS-200-NPT-CL600-056",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-CS-200-NPT-CL600-056",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-CS-200-FLD-CL150-057 - 2\", Carbon Steel, Coupling, Flanged, Class 150, Schedule 80",
+      "requested_sku_text": "CPL-CS-200-FLD-CL150-057",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-CS-200-FLD-CL150-057",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-GAL-200-NPT-CL150-058 - 2\", Galvanized Steel, Coupling, NPT, Class 150, Schedule 40",
+      "requested_sku_text": "CPL-GAL-200-NPT-CL150-058",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-GAL-200-NPT-CL150-058",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-PVC-200-SOK-NA-059 - 2\", PVC, Coupling, Socket, Schedule 80",
+      "requested_sku_text": "CPL-PVC-200-SOK-NA-059",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-PVC-200-SOK-NA-059",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-CS-075-NPT-CL600-060 - 3/4\", Carbon Steel, Coupling, NPT, Class 600, Schedule 80",
+      "requested_sku_text": "CPL-CS-075-NPT-CL600-060",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-CS-075-NPT-CL600-060",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-CS-075-FLD-CL600-061 - 3/4\", Carbon Steel, Coupling, Flanged, Class 600, Schedule 80",
+      "requested_sku_text": "CPL-CS-075-FLD-CL600-061",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-CS-075-FLD-CL600-061",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-CS-300-NPT-CL150-062 - 3\", Carbon Steel, Coupling, NPT, Class 150, Schedule 80",
+      "requested_sku_text": "CPL-CS-300-NPT-CL150-062",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-CS-300-NPT-CL150-062",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-CS-300-FLD-CL150-063 - 3\", Carbon Steel, Coupling, Flanged, Class 150, Schedule 80",
+      "requested_sku_text": "CPL-CS-300-FLD-CL150-063",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-CS-300-FLD-CL150-063",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-PVC-300-SOK-CL125-064 - 3\", PVC, Coupling, Socket, Class 125, Schedule 80",
+      "requested_sku_text": "CPL-PVC-300-SOK-CL125-064",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-PVC-300-SOK-CL125-064",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-CS-400-NPT-CL300-065 - 4\", Carbon Steel, Coupling, NPT, Class 300, Schedule 80",
+      "requested_sku_text": "CPL-CS-400-NPT-CL300-065",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-CS-400-NPT-CL300-065",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-CS-400-FLD-CL150-066 - 4\", Carbon Steel, Coupling, Flanged, Class 150, Schedule 40",
+      "requested_sku_text": "CPL-CS-400-FLD-CL150-066",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-CS-400-FLD-CL150-066",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-SS-400-FLD-CL150-067 - 4\", Stainless Steel, Coupling, Flanged, Class 150, Schedule 80",
+      "requested_sku_text": "CPL-SS-400-FLD-CL150-067",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-SS-400-FLD-CL150-067",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "CPL-SS-400-FLD-CL150-068 - 4\", Stainless Steel, Coupling, Flanged, Class 150, Schedule 40",
+      "requested_sku_text": "CPL-SS-400-FLD-CL150-068",
+      "requested_qty": 40,
+      "expected_status": "matched",
+      "expected_matched_sku": "CPL-SS-400-FLD-CL150-068",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 40.0,
+      "expected_moq_adjusted": false
+    },
+    {
+      "raw_text": "EL45-SS-150-NPT-CL300-102 - 1-1/2\", Stainless Steel, 45\u00b0 Elbow, NPT, Class 300, Schedule 40",
+      "requested_sku_text": "EL45-SS-150-NPT-CL300-102",
+      "requested_qty": 20,
+      "expected_status": "matched",
+      "expected_matched_sku": "EL45-SS-150-NPT-CL300-102",
+      "expected_confidence_min": 0.7,
+      "expected_adjusted_qty": 20.0,
+      "expected_moq_adjusted": false
+    }
+  ]
+}
